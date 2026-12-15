@@ -1,3 +1,3 @@
 # games-assets
 
-[https://grab3d.com/](grab3d)
+[grab3d](https://grab3d.com/)
